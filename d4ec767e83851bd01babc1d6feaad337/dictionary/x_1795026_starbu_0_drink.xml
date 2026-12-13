@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e374cf7e83c51bd01babc1d6feaad342" label="Starbucks drink" max_length="40" name="x_1795026_starbu_0_drink" type="collection">
+        <element label="Price (INR)" mandatory="true" max_length="40" name="u_price" type="integer"/>
+        <element default="true" label="Available" max_length="40" name="u_available" type="boolean"/>
+        <element display="true" label="Drink name" mandatory="true" max_length="100" name="u_drink_name" type="string"/>
+        <element choice="1" label="Category" max_length="40" name="u_category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Hot Coffee" sequence="100" value="hot_coffee"/>
+                <element inactive_on_update="false" label="Tea" sequence="400" value="tea"/>
+                <element inactive_on_update="false" label="Frappuccino" sequence="300" value="frappuccino"/>
+                <element inactive_on_update="false" label="Cold Coffee" sequence="200" value="cold_coffee"/>
+            </choice>
+        </element>
+    </element>
+</database>

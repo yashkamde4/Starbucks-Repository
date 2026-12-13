@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8084c7be83c51bd01babc1d6feaad3c6" extends="task" label="Starbucks" max_length="40" name="x_1795026_starbu_0_order" type="collection">
+        <element label="Employee name" mandatory="true" max_length="100" name="u_emp_name" type="string"/>
+        <element label="Customisation notes" max_length="500" name="u_custom_notes" type="string"/>
+        <element default="1" label="Quantity" mandatory="true" max_length="40" name="u_quantity" type="integer"/>
+        <element label="Customisation needed" max_length="40" name="u_is_custom" type="boolean"/>
+        <element choice="3" default="pickup" label="Delivery type" max_length="40" name="u_delivery_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Counter pickup" sequence="100" value="pickup"/>
+                <element inactive_on_update="false" label="Desk delivery" sequence="200" value="desk"/>
+            </choice>
+        </element>
+        <element label="Employee email" max_length="100" name="u_emp_email" type="email"/>
+        <element label="Total price (INR)" max_length="40" name="u_total_price" read_only="true" read_only_option="instance_configured" type="integer"/>
+        <element label="Employee ID" mandatory="true" max_length="40" name="u_emp_id" type="string"/>
+        <element label="Drink" mandatory="true" max_length="32" name="u_drink" reference="x_1795026_starbu_0_drink" reference_qual="u_available=true" reference_qual_condition="u_available=true" type="reference"/>
+        <element label="Desk location" max_length="100" name="u_desk_location" type="string"/>
+        <element choice="3" default="tall" label="Size" max_length="40" name="u_size" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Grande" sequence="200" value="grande"/>
+                <element inactive_on_update="false" label="Venti" sequence="300" value="venti"/>
+                <element inactive_on_update="false" label="Tall" sequence="100" value="tall"/>
+            </choice>
+        </element>
+    </element>
+</database>
