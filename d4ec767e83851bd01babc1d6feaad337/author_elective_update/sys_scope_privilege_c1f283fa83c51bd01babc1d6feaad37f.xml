@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="DELETE">
+        <operation>execute</operation>
+        <source_scope display_value="Starbucks Application">d4ec767e83851bd01babc1d6feaad337</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-13 05:41:18</sys_created_on>
+        <sys_id>c1f283fa83c51bd01babc1d6feaad37f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GlideRecord.setValue</sys_name>
+        <sys_package display_value="Starbucks Application" source="x_1795026_starbu_0">d4ec767e83851bd01babc1d6feaad337</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Starbucks Application">d4ec767e83851bd01babc1d6feaad337</sys_scope>
+        <sys_update_name>sys_scope_privilege_c1f283fa83c51bd01babc1d6feaad37f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:41:18</sys_updated_on>
+        <target_name>GlideRecord.setValue</target_name>
+        <target_scope display_value="Global">global</target_scope>
+        <target_type>scriptable</target_type>
+    </sys_scope_privilege>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Starbucks Application">d4ec767e83851bd01babc1d6feaad337</application>
+        <file_path/>
+        <instance_id>c583e9f2db2af190b1eb9027c59619d6</instance_id>
+        <instance_name>dev218415</instance_name>
+        <name>sys_scope_privilege_c1f283fa83c51bd01babc1d6feaad37f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege"><sys_scope_privilege action="INSERT_OR_UPDATE"><operation>execute</operation><source_scope display_value="Starbucks Application">d4ec767e83851bd01babc1d6feaad337</source_scope><status>allowed</status><sys_class_name>sys_scope_privilege</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 05:41:18</sys_created_on><sys_id>c1f283fa83c51bd01babc1d6feaad37f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>GlideRecord.setValue</sys_name><sys_package display_value="Starbucks Application" source="x_1795026_starbu_0">d4ec767e83851bd01babc1d6feaad337</sys_package><sys_policy/><sys_scope display_value="Starbucks Application">d4ec767e83851bd01babc1d6feaad337</sys_scope><sys_update_name>sys_scope_privilege_c1f283fa83c51bd01babc1d6feaad37f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 05:41:18</sys_updated_on><target_name>GlideRecord.setValue</target_name><target_scope display_value="Global">global</target_scope><target_type>scriptable</target_type></sys_scope_privilege></record_update>]]></payload>
+        <payload_hash>-1896770661</payload_hash>
+        <record_name>GlideRecord.setValue</record_name>
+        <reverted_from/>
+        <source>d8ec767e83851bd01babc1d6feaad33b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-13 05:41:18</sys_created_on>
+        <sys_id>49f283fa83c51bd01babc1d6feaad383</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a26deb79340000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:41:18</sys_updated_on>
+        <type>Cross scope privilege</type>
+        <update_guid>c1f283fa89c51bd054872e40dc632982</update_guid>
+        <update_guid_history>c1f283fa89c51bd054872e40dc632982:-1896770661</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-13 05:47:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_scope_privilege">sys_scope_privilege</sys_db_object>
+        <sys_id>848b6b1aaac74532a93b921470308a49</sys_id>
+        <sys_metadata>c1f283fa83c51bd01babc1d6feaad37f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GlideRecord.setValue</sys_name>
+        <sys_package display_value="Starbucks Application" source="x_1795026_starbu_0">d4ec767e83851bd01babc1d6feaad337</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Starbucks Application">d4ec767e83851bd01babc1d6feaad337</sys_scope>
+        <sys_scope_delete display_value="">01832b975ca6468080466f2ca6ae3210</sys_scope_delete>
+        <sys_update_name>sys_scope_privilege_c1f283fa83c51bd01babc1d6feaad37f</sys_update_name>
+        <sys_update_version display_value="sys_scope_privilege_c1f283fa83c51bd01babc1d6feaad37f">49f283fa83c51bd01babc1d6feaad383</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:47:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

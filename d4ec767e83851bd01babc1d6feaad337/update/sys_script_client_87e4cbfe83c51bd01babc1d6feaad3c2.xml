@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>u_quantity</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Calculate price on u_quantity</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading) return;
+    if (!g_form.getValue('u_drink')) {
+        g_form.setValue('u_total_price', '');
+        return;
+    }
+    g_form.getReference('u_drink', function (drink) {
+        var extra = { tall: 0, grande: 40, venti: 70 }[g_form.getValue('u_size')] || 0;
+        var qty = parseInt(g_form.getValue('u_quantity'), 10) || 0;
+        g_form.setValue('u_total_price', (parseInt(drink.u_price, 10) + extra) * qty);
+    });
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-13 05:49:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>87e4cbfe83c51bd01babc1d6feaad3c2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Calculate price on u_quantity</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Starbucks Application" source="x_1795026_starbu_0">d4ec767e83851bd01babc1d6feaad337</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Starbucks Application">d4ec767e83851bd01babc1d6feaad337</sys_scope>
+        <sys_update_name>sys_script_client_87e4cbfe83c51bd01babc1d6feaad3c2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:49:54</sys_updated_on>
+        <table>x_1795026_starbu_0_order</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
