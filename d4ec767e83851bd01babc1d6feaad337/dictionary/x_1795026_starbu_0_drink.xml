@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e374cf7e83c51bd01babc1d6feaad342" label="Starbucks drink" max_length="40" name="x_1795026_starbu_0_drink" type="collection">
+        <element label="Total Bill $" max_length="40" name="total_bill" type="string"/>
         <element label="Price (INR)" mandatory="true" max_length="40" name="u_price" type="integer"/>
         <element default="true" label="Available" max_length="40" name="u_available" type="boolean"/>
         <element display="true" label="Drink name" mandatory="true" max_length="100" name="u_drink_name" type="string"/>
@@ -11,5 +12,6 @@
                 <element inactive_on_update="false" label="Cold Coffee" sequence="200" value="cold_coffee"/>
             </choice>
         </element>
+        <element label="Remaining Due" max_length="40" name="remaining_due" type="string"/>
     </element>
 </database>
