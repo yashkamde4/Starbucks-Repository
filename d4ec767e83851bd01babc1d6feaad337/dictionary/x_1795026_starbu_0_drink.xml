@@ -12,5 +12,6 @@
                 <element inactive_on_update="false" label="Cold Coffee" sequence="200" value="cold_coffee"/>
             </choice>
         </element>
+        <element label="Remaining Due" max_length="40" name="remaining_due" type="string"/>
     </element>
 </database>
